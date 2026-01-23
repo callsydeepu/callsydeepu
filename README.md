@@ -1,5 +1,5 @@
 # 💫 About Me:
-Practicing machine learning projects (regression, anomaly detection, model evaluation)<br>I’m looking to collaborate on Beginner-friendly ML & data analysis projects<br>I’m looking for help with Designing proper ML workflows instead of messy notebooks<br>I learn best by breaking my code first — then figuring out why it failed
+Practicing machine learning projects (regression, anomaly detection, model evaluation)<br>I’m looking to collaborate on Beginner-friendly ML,data analysis projects & ImageProcessing<br>I’m looking for help with Designing proper ML workflows instead of messy notebooks<br>I learn best by breaking my code first — then figuring out why it failed
 
 
 # 💻 Tech Stack:
