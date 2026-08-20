@@ -1,5 +1,9 @@
 # 💫 About Me:
-Practicing machine learning projects (regression, anomaly detection, model evaluation)<br>I’m looking to collaborate on Beginner-friendly ML,data analysis projects & ImageProcessing<br>I’m looking for help with Designing proper ML workflows instead of messy notebooks<br>I learn best by breaking my code first — then figuring out why it failed
+Practicing Machine Learning and Data Science through hands-on projects in regression, classification, anomaly detection, model evaluation, and data analysis.<br>
+I’m interested in collaborating on beginner-friendly Machine Learning, Data Science, and Image Processing projects.<br>
+I’m currently focused on designing clean and reliable ML workflows instead of messy notebook-based implementations.<br>
+I enjoy breaking my code, understanding why it fails, and improving it step by step.<br>
+I’m exploring Deep Learning, Computer Vision, NLP, and AI Engineering to build practical real-world solutions.
 
 
 # 💻 Tech Stack:
